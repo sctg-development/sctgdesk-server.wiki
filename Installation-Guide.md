@@ -95,3 +95,19 @@ Note: the DATABASE_URL environment variable is used during the compilation proce
 
 #### Verify Docker Compose Installation
 - Run `docker-compose --version` to check if the installation was successful.
+
+## Running the Docker Image
+
+Running the Sctgdesk-server stack is straightforward using Docker Compose. Follow these steps to get it up and running:
+
+1. **Fetch the Docker Compose File**: Clone the repository or download the `docker-compose.yml` file directly.
+
+2. **Edit the Docker Compose File**: Open the `docker-compose.yml` file in a text editor. Locate the DNS names for your server within the file and replace them with the correct values.
+
+3. **Launch the Docker Stack**: Navigate to the directory containing your modified `docker-compose.yml` file. Run the following command to start the Docker stack:
+
+    ```bash
+    docker-compose up
+    ```
+
+By following these steps, you should have a working Sctgdesk-server stack running on your machine.
