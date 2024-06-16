@@ -10,7 +10,8 @@ If you're running the server outside a Kubernetes environment, it's crucial to i
 
 1. **Issue a Let's Encrypt Certificate**: The first step is to issue a Let's Encrypt certificate for your server. This will enable HTTPS connections, providing a basic level of security.
 
-2. **Configure HAProxy**: After obtaining your certificate, you can use HAProxy to add an additional layer of security. Edit the sample HAProxy configuration file as needed to suit your environment.
+2. **Configure HAProxy**: After obtaining your certificate, you can use HAProxy to add an additional layer of security. Edit the sample HAProxy configuration file as needed to suit your environment.  
+Note that the 21116 tcp and udp ports are not controlled by this HAProxy ( HAProxy does not support udp )
 
 ```haproxy
 # your-server-fqdn is 1.2.3.4
