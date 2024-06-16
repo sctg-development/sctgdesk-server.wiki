@@ -2,6 +2,14 @@
 
 We welcome contributions to this project from developers with various skill sets and areas of expertise. Here are some ways you can contribute:
 
+# Documentation
+
+Proper documentation is essential for the success of this project. This wiki serves as the central hub for that documentation, providing users with the information they need and guiding contributors through our codebase.
+
+We welcome contributions to improve our documentation. If you have the time and interest, your help would be greatly appreciated. Whether it's fixing typos, improving readability, or writing new sections, every contribution helps!
+
+Remember, a well-documented project is a successful project. Thank you for your interest and support!
+
 ## Vue3 and TypeScript Developers
 If you have experience with Vue3 and TypeScript, your skills can be put to use in improving the web console, which is currently in the early stages of development.
 
