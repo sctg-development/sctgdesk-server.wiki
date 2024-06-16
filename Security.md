@@ -35,13 +35,6 @@ frontend hbbs_wss
     bind 1.2.3.4:21120 ssl crt /etc/haproxy/your-server-fqdn.pem
     default_backend hbbs_wss_backend
 
-frontend hbbs_api
-    mode http
-    option forwardfor
-    bind 1.2.3.4:21114 ssl crt /etc/haproxy/your-server-fqdn.pem
-    http-request set-header X-Forwarded-Proto https
-    default_backend hbbs_api_backend
-
 frontend hbbs_api_443
     mode http
     option forwardfor
