@@ -15,7 +15,8 @@
 2. Access the User Interface
    - Navigate to the `Edit` tab
    - Click on the `Edit` button corresponding to the user whose password you want to change
-<img width="300" alt="Capture d’écran 2024-07-04 à 08 15 18" src="https://github.com/sctg-development/sctgdesk-server/assets/165936401/346c2ee4-3ee0-4e51-b4a7-41d414fc4f94">
+<img width="300" alt="Capture d’écran 2024-07-04 à 08 13 40" src="https://github.com/sctg-development/sctgdesk-server/assets/165936401/6a03983e-95c9-4091-95c3-b09606625de7">
+
 
 3. Change the Password
    - Enter the new password twice in the provided fields
