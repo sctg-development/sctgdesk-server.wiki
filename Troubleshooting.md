@@ -9,8 +9,8 @@ Frequently asked questions about the SctgDesk Server Program, with answers.
 
    1. Open a terminal and generate a new bcrypt password:
       ```bash
-      # Replace 'myNewPassword' with your desired password
-      htpasswd -nbB -C 12 user myNewPassword | awk -F: '{print $2}'
+      # Replace 'monMotDePasse' with your desired password
+      htpasswd -nbB -C 12 user monMotDePasse | awk -F: '{print $2}'
       ```
       Example output:
       ```
