@@ -12,7 +12,7 @@
 <img width="300" alt="Capture d’écran 2024-07-04 à 08 13 13" src="https://github.com/sctg-development/sctgdesk-server/assets/165936401/b9a4ed0c-fd1f-4a36-a7f2-94fd31f7cb1a">
 
 
-2. Access the Edit Interface
+2. Access the User Interface
    - Navigate to the `Edit` tab
    - Click on the `Edit` button corresponding to the user whose password you want to change
 <img width="300" alt="Capture d’écran 2024-07-04 à 08 15 18" src="https://github.com/sctg-development/sctgdesk-server/assets/165936401/346c2ee4-3ee0-4e51-b4a7-41d414fc4f94">
