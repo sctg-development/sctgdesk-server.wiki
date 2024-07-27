@@ -28,7 +28,7 @@ Frequently asked questions about the SctgDesk Server Program, with answers.
 2. Q: Why am I experiencing frequent "Reset by peer" errors when trying to connect to remote devices?
    A: This issue may be caused by the UDP receive buffer size being set too low in your server's Linux kernel configuration. This can particularly occur with certain server provider system images.
 
-   To fix this:
+   To fix this (credit to [MrChenhtlss](https://github.com/MrChenhtlss)) :
    1. Edit the `/etc/sysctl.conf` file on your server.
    2. Look for the line containing `net.core.rmem_max=`.
    3. Either delete this line or comment it out (by adding a # at the beginning of the line).
